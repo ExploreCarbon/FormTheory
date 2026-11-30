@@ -4,7 +4,7 @@ Tags: forms, form builder, contact form, conditional logic, webhooks
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -81,6 +81,9 @@ No. Webhook secrets are blanked in exported JSON.
 Set the retention period (days) under FormTheory > Settings. 0 keeps entries forever; the maximum is 3650. A daily job deletes older entries and their webhook log rows.
 
 == Changelog ==
+
+= 1.3.2 =
+* Fix: reCAPTCHA token was verified twice per submit; Google rejects reused tokens (timeout-or-duplicate), so every submit failed with "Spam check failed".
 
 = 1.3.1 =
 * Admin builder: separate sections for Fields, Form settings, Notifications and Webhooks.

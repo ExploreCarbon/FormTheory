@@ -420,12 +420,6 @@ class FormTheory_Frontend {
 				}
 			}
 		}
-		if ( ! $errors ) {
-			$captcha = FormTheory_Recaptcha::verify();
-			if ( $captcha ) {
-				$errors['_form'] = $captcha;
-			}
-		}
 
 		$raw    = isset( $post['ft'] ) && is_array( $post['ft'] ) ? $post['ft'] : array();
 		$fields = FormTheory_Fields::data_fields( $form['config']['fields'] );
